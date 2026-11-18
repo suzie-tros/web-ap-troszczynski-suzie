@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    color: darkslategray;
+}
+
+h1 {
+    color: steelblue;
+}
+
+h2 {
+    color: teal;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+.recommandee {
+    font-weight: bold;
+    color: seagreen;
+}
+
+.déconseillé {
+    font-weight: bold;
+    color: darkred;
+}
+
+em {
+    font-style: italic;
+    color: mistyrose;
+}
+
+.a {
+
+    transition: background-color 0.5s;
+}
+
+.a:hover {
+    background-color: lavenderblush;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 16px;
+}
+
+nav a {
+    color: darkslategray;
+    text-decoration: none;
+}
+
+nav a:visited {
+    color: darkslategray;
+}
+
+nav a:hover {
+    color: seagreen;
+    text-decoration: underline;
+}
